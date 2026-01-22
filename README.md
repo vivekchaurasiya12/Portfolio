@@ -1,4 +1,4 @@
-# Vivek Chaurasiya's Portfolio
+# Dhruv Gupta's Portfolio
 
 Welcome to my personal portfolio! This site showcases my skills, projects, and experience as a Developer.
 
@@ -38,16 +38,17 @@ To view or modify this portfolio locally:
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/vivekchaurasiya12/Portfolio.git
+   git clone https://github.com/dhruvgupta12/Portfolio.git
    cd Portfolio
 
 ## Usage
-Visit the portfolio at [Live Site URL.](https://vivekchaurasiya12.github.io/Portfolio/)
+Visit the portfolio at [Live Site URL.](https://github.com/mahajandhruv26)
 Explore sections including About Me, Projects, Skills, and Contact.
 Use the Contact Form to reach out for collaboration or opportunities.
 
 ## Contact
-- **📧 Email:** [vivekchaurasiyatutorials@gmail.com](mailto:vivekchaurasiyatutorials@gmail.com)
-- **🔗 LinkedIn:** [vivek kumar chaurasiya](https://www.linkedin.com/in/vivekkumarchaurasiya12/)
-- **💼 GitHub:** [vivek kumar chaurasiya](https://github.com/vivekchaurasiya12)
+- **📧 Email:** [mahajandhruv26@gmail.com](mailto:mahajandhruv26@gmail.com)
+- **🔗 LinkedIn:** [dhruv gupta](https://www.linkedin.com/in/dhruv-gupta-63a5b7222)
+Visit the portfolio at [Live Site URL.](https://github.com/mahajandhruv26)
+- **💼 GitHub:** [dhruv gupta](https://github.com/mahajandhruv26)
 
